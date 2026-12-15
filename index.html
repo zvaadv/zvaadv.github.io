@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zamariola Vilhena Advogados</title>
+<meta name="description" content="Zamariola Vilhena Advogados. Rua Iguatemi, 192, cj. 114, Itaim Bibi, São Paulo - SP.">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+@font-face{font-family:"Unbounded";font-weight:900;font-style:normal;font-display:swap;src:url("fonts/unbounded-latin-900-normal.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;font-style:normal;font-display:swap;src:url("fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:500;font-style:normal;font-display:swap;src:url("fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2")}
+
+*{box-sizing:border-box}
+html,body{margin:0;background:#111111;color:#FFFFFF}
+body{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;-webkit-font-smoothing:antialiased}
+p{margin:0}
+a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}
+a:hover,a:focus-visible{border-bottom-color:currentColor}
+a:focus-visible{outline:2px solid #FF4F1F;outline-offset:3px}
+
+main{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:64px;padding:clamp(28px,6vw,88px)}
+.marca-area{flex:1;display:flex;align-items:center}
+
+/* logomarca: a moldura laranja e o nome */
+.marca{position:relative;display:inline-block;margin:0;font-weight:400;font-size:clamp(40px,8.5vw,96px);padding:.34em .4em .4em .4em}
+.marca::before,.marca::after{content:"";position:absolute;width:.56em;height:.56em;border:0 solid #FF4F1F}
+.marca::before{top:0;left:0;border-top-width:.13em;border-left-width:.13em}
+.marca::after{bottom:0;right:0;border-bottom-width:.13em;border-right-width:.13em}
+.marca .nome{display:block;font-family:"Unbounded",sans-serif;font-weight:900;line-height:.9;letter-spacing:-.055em;white-space:nowrap}
+.marca .advogados{display:block;font-size:.354em;color:#C8C8C2;margin-top:.2em;letter-spacing:.02em;line-height:1}
+
+.contatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px 40px;border-top:1px solid #3A3A37;padding-top:28px;font-size:14px;line-height:1.7}
+.contatos .rotulo{font-weight:500}
+.contatos a{color:#C8C8C2}
+.contatos a:hover{color:#FFFFFF}
+</style>
+</head>
+<body>
+<main>
+  <div class="marca-area">
+    <h1 class="marca" aria-label="Zamariola Vilhena Advogados">
+      <span class="nome" aria-hidden="true">zamariola<br>vilhena</span>
+      <span class="advogados" aria-hidden="true">advogados</span>
+    </h1>
+  </div>
+
+  <div class="contatos">
+    <address style="font-style:normal">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Iguatemi+192+S%C3%A3o+Paulo" target="_blank" rel="noopener">rua iguatemi, 192 — cj. 114<br>itaim bibi · são paulo — sp<br>01451-010</a>
+    </address>
+    <div>
+      <p class="rotulo">Ricardo Zamariola Junior</p>
+      <p><a href="mailto:rza@zva.adv.br">rza@zva.adv.br</a></p>
+    </div>
+    <div>
+      <p class="rotulo">Kátia Vilhena Reina</p>
+      <p><a href="mailto:kvr@zva.adv.br">kvr@zva.adv.br</a></p>
+    </div>
+    <div>
+      <p class="rotulo">escritório</p>
+      <p><a href="mailto:contato@zva.adv.br">contato@zva.adv.br</a></p>
+      <!-- TELEFONE DO ESCRITÓRIO: quando o número existir, apague as marcas de comentário desta linha
+           e troque os dois X (no link "tel:" só números, com +55 e DDD; no texto, o formato de exibição).
+      <p><a href="tel:+5511XXXXXXXXX">+55 11 XXXX-XXXX</a></p>
+      -->
+    </div>
+  </div>
+</main>
+</body>
+</html>
