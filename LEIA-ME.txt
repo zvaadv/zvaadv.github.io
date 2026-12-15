@@ -1,0 +1,42 @@
+ZAMARIOLA VILHENA ADVOGADOS — PÁGINA PROVISÓRIA (zva.adv.br)
+
+Esta pasta é um site estático de uma página só. Não precisa de banco de dados,
+PHP, WordPress nem instalação de nada.
+
+COMO PUBLICAR
+Envie o conteúdo desta pasta, mantendo as subpastas, para a raiz do domínio
+zva.adv.br. O arquivo index.html é a página inicial.
+
+CONTEÚDO
+  index.html                 a página (HTML e CSS no mesmo arquivo, sem JavaScript)
+  fonts/                     fontes hospedadas no próprio site (Unbounded 900 e
+                             JetBrains Mono 400/500), licença SIL Open Font License,
+                             textos das licenças incluídos
+  img/favicon.svg            ícone da aba do navegador
+  img/favicon-32.png         ícone da aba, para navegadores antigos
+  img/apple-touch-icon.png   ícone para a tela inicial do celular
+  img/ZV-logo-completo-*     logomarca em PNG transparente e SVG, versões para
+                             fundo claro e fundo escuro (não são usadas pela página;
+                             estão aqui para o site definitivo)
+
+TELEFONE DO ESCRITÓRIO
+O número ainda não existe. A linha do telefone já está no index.html, dentro de
+um comentário (procure por "TELEFONE DO ESCRITÓRIO"). Quando o número existir:
+  1. apague as marcas de comentário em volta da linha;
+  2. no link "tel:", use só números, com +55 e DDD (ex.: tel:+551130001234);
+  3. no texto visível, use o formato de exibição (ex.: +55 11 3000-1234).
+
+REFERÊNCIAS DA MARCA
+  preto  #111111   (fundo)
+  branco #FFFFFF   (nome e rótulos)
+  cinza  #C8C8C2   (e-mails, endereço e "advogados")
+  laranja #FF4F1F  (cantos da moldura; usar só na logomarca)
+  Logomarca: "zamariola vilhena" em Unbounded 900, entrelinha 0,9, espaçamento
+  entre letras -0,055em, com dois cantos laranja enquadrando o nome.
+  Textos de apoio: JetBrains Mono.
+
+PRIVACIDADE
+A página não tem formulários, cookies, análise de acesso nem conteúdo de
+terceiros (as fontes são servidas pelo próprio site). Se forem incluídos
+ferramentas de estatística ou formulários no site definitivo, será preciso
+rever a política de privacidade e o aviso de cookies.
